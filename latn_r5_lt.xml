@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+Glaustas lietuviškas išdėstymas. Raidčių mygtukų dydis sudvigubintas. Raidės dėliotos pagal jomis žymimų garsų giminingumą ar panašiai. Rečiau vartojamos raidės, ženklai bei raidės su pridėtiniais ženklais nukeltos į „slydimo“ lygius.
+ -->
+<keyboard width="10" name="R5" script="latin">
+  <row>
+    <key width="2.0" key0="e" key1="1" key2="ė" key3="'" key4="ę"/>
+    <key width="2.0" key0="a" key1="2" key2="&amp;" key3="@" key4="ą"/>
+    <key width="2.0" key0="t" key1="3" key2="č" key3="d" key4="c"/>
+    <key width="2.0" key0="k" key1="4" key2="h" key3="g" key4="q"/>
+    <key width="2.0" key0="p" key1="5" key2="f" key3="b" key4="&quot;"/>
+  </row>
+  <row>
+    <key width="2.0" key0="u" key1="v" key2="ū" key3="w" key4="ų"/>
+    <key width="2.0" key0="i" key1="j" key2="y" key3="x" key4="į"/>
+    <key width="2.0" key0="s" key1="6" key2="š" key3="z" key4="ž"/>
+    <key width="2.0" key0="r" key1="7" key2="%" key3="€" key4="$"/>
+    <key width="2.0" key0="l" key1="8" key2="=" key3="\\" key4="/"/>
+  </row>
+  <row>
+    <key width="2.0" key0="shift" key1="loc capslock" key2="~" key3="&lt;" key4="&gt;"/>
+    <key width="2.0" key0="o" key1="\?" key2="!" key3="+" key4="-"/>
+    <key width="2.0" key0="n" key1=";" key2=":" key3="," key4="."/>
+    <key width="2.0" key0="m" key1="9" key2="0" key3="(" key4=")"/>
+    <key width="2.0" key0="backspace" key1="*" key2="delete" key3="_" key4="\#"/>
+  </row>
+</keyboard>
